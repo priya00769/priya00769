@@ -226,8 +226,6 @@ A cloud-native student wellness platform architecture modeled using Meshery Play
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 Finalist — IEEE Coding Competition.
-- 🚀 Participated in hackathons including BITS Hyderabad and Hacktraid.
 - 🎨 Earned Layer5 / Meshery Design Pioneer recognition for cloud-native design work.
 - 🌱 Participating in the Microsoft Learn community journey, focusing on the Community Influencer path.
 - 📚 Continuously expanding technical knowledge through certifications, hands-on projects and independent learning.
