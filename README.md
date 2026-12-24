@@ -98,83 +98,84 @@ I'm someone who loves understanding how things work, experimenting with new tech
 
 ---
 
+
 ## 💡 Featured Projects
 
-### 01. ResQ Nexus
+### 🚨 01. ResQ Nexus
 **AI-Assisted Emergency Response & Disaster Coordination**
 
-An emergency response platform designed to connect citizens, responders, volunteers, shelters and relief resources through intelligent incident analysis and coordinated action.
+An AI-assisted platform connecting citizens, responders, volunteers, shelters and relief resources during natural disasters and emergencies.
 
-- Emergency reporting and location-based incident tracking.
-- AI-assisted emergency classification and information extraction.
-- Incident prioritization and response coordination.
-- Disaster monitoring and map-based visualization.
+- Emergency reporting and location-based tracking.
+- AI-assisted emergency classification.
+- Incident prioritization.
+- Responder and resource coordination.
 
-**Tech Stack:** React · TypeScript · Vite · Express · Gemini AI · Google Maps · WebSockets
+**Tech Stack:** React · TypeScript · Vite · Python · FastAPI · Firebase · AI
 
-🔗 [Explore Repository](https://github.com/priya00769/ResQ-Nexus)
+🔗 [View Repository](https://github.com/priya00769/ResQNexus)
 
 ---
 
-### 02. ReVive
+### 🌱 02. ReVive
 **Digital Addiction Awareness & Student Mental Wellness Support System**
 
-A student-focused digital wellness platform designed to encourage healthier technology habits and promote awareness of digital addiction.
+A student-focused digital wellness platform promoting healthier technology usage and awareness of digital addiction.
 
 - Digital wellness awareness.
 - Healthy screen-time habits.
 - Student mental wellness support.
-- Wellness activities and educational resources.
+- Educational resources and wellness activities.
 
 **Tech Stack:** HTML · CSS · JavaScript
 
-🔗 [Explore Repository](https://github.com/priya00769/revive)
+🔗 [View Repository](https://github.com/priya00769/revive)
 
 ---
 
-### 03. Speech Translator
+### 🌍 03. Speech Translator
 **Multilingual Speech Translation Web Application**
 
-A multilingual translation application designed to make language translation more accessible, supporting over 280 languages through translation API integration.
+A multilingual translation application supporting 280+ languages through translation API integration.
 
 - Multilingual translation support.
 - Django-based backend.
-- API integration and request processing.
-- Improved handling of translation requests.
+- Translation API integration.
+- Request processing and optimization.
 
 **Tech Stack:** Python · Django · Google Translate API
 
-🔗 [Explore Repository](https://github.com/priya00769/Speech_Translator)
+🔗 [View Repository](https://github.com/priya00769/Speech_Translator)
 
 ---
 
-### 04. Crypto-Locker
+### 🔐 04. Crypto-Locker
 **Secure File Encryption System**
 
-A file encryption and decryption application developed to explore cryptographic concepts and secure file handling.
+A file encryption and decryption application developed using Triple DES cryptography.
 
 - File encryption and decryption.
-- Triple DES cryptographic algorithm.
 - Modular key generation.
-- Structured encryption workflows.
+- Secure encryption workflows.
+- Object-oriented implementation.
 
 **Tech Stack:** Python · Django · Triple DES
 
-🔗 [Explore Repository](https://github.com/priya00769/Cryptography)
+🔗 [View Repository](https://github.com/priya00769/Cryptography)
 
 ---
 
-### 05. Cloud-Native Student Wellness Platform
+### ☁️ 05. Cloud-Native Student Wellness Platform
 **Meshery & Kubernetes Architecture Design**
 
-A cloud-native student wellness platform architecture modeled using Meshery Playground.
+A cloud-native application architecture modeled using Meshery Playground.
 
-- Kubernetes-oriented application architecture.
+- Kubernetes-oriented architecture.
 - Deployment, Service and ConfigMap components.
 - Visual infrastructure design.
-- Exported Meshery design documentation.
+- Meshery design export and documentation.
 
-**Tech Stack:** Meshery · Kubernetes · YAML · Cloud-Native Architecture
+**Tech Stack:** Meshery · Kubernetes · YAML
 
 🏆 Recognition: Layer5 Design Pioneer / First Design
 
